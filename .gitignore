@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime artifacts
+logs/
+output/
+docker-data/
+doc/
+D:/
+
+# Model and dataset caches
+models/
+ai_models/
+huggingface_cache/
+.cache/
+
+# Large binary artifacts
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.pt
+*.pth
+*.safetensors
+*.bin
+
